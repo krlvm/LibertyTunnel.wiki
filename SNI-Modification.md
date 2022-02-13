@@ -63,7 +63,7 @@ PowerTunnel never decrypts and analyzes your traffic.
 
 PowerTunnel re-crytps your HTTPS session to remove SNI, so you have to install PowerTunnel Root CA.
 
-Please, see [PowerTunnel Wiki](https://github.com/krlvm/PowerTunnel/wiki/PowerTunnel-Monitor) to learn how to install the Root CA.
+Please, see [PowerTunnel Wiki](https://github.com/krlvm/PowerTunnel/wiki/SNI-Tricks#step-3-install-powertunnel-root-ca) to learn how to install the Root CA.
 
 ***
 
