@@ -68,7 +68,7 @@ Please, see [PowerTunnel Wiki](https://github.com/krlvm/PowerTunnel/wiki/PowerTu
 ***
 
 ### Removing PowerTunnel Root CA
-Please, see [PowerTunnel Wiki](https://github.com/krlvm/PowerTunnel/wiki/PowerTunnel-Monitor#removing-powertunnel-root-ca) to learn how to remove the Root CA.
+Please, see [PowerTunnel Wiki](https://github.com/krlvm/PowerTunnel/wiki/SNI-Tricks#removing-powertunnel-root-ca) to learn how to remove the Root CA.
 
 ***
 
@@ -76,6 +76,6 @@ Please, see [PowerTunnel Wiki](https://github.com/krlvm/PowerTunnel/wiki/PowerTu
 Seems that this method doesn't work with your ISP's DPI. Keep in mind that some websites want to enforce you using their original certificates, so that method can't be applied to them.\
 Use "chunking" method or any encrypted connection, such as VPN or Tor.
 
-If you have problems with the Root CA, please see [PowerTunnel Wiki](https://github.com/krlvm/PowerTunnel/wiki/PowerTunnel-Monitor#troubleshooting).
+If you have problems with the Root CA, please see [PowerTunnel Wiki](https://github.com/krlvm/PowerTunnel/wiki/SNI-Tricks#troubleshooting).
 
 Open an [issue](https://github.com/krlvm/LibertyTunnel/issues/new) in the GitHub Repository if you have any questsions.
